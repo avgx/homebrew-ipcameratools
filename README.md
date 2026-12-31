@@ -4,13 +4,17 @@ Homebrew tap for command-line tools from [ipcamera.tools](https://ipcamera.tools
 
 ## Installation
 
+Homebrew 6 and newer require third-party taps to be trusted explicitly before
+their formulae can be loaded:
+
 ```sh
 brew tap avgx/ipcameratools
+brew trust avgx/ipcameratools
 brew install onvif-probe
 ```
 
 `onvif-probe` depends on `mmprobe` and installs it automatically. To install
-both explicitly:
+both explicitly (after tapping and trusting the tap):
 
 ```sh
 brew install onvif-probe mmprobe
